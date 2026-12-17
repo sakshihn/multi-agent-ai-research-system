@@ -1,0 +1,43 @@
+# ==========================================
+# MULTI-AGENT AI RESEARCH SYSTEM
+# ==========================================
+
+# Core LangChain ecosystem
+langchain>=1.0,<2.0
+langchain-google-genai>=4.0,<5.0
+langgraph>=1.0,<2.0
+
+# Google Gemini integration
+google-genai>=1.0,<3.0
+
+# Web Search
+tavily-python>=0.3.0,<1.0
+
+# Web Scraping
+beautifulsoup4>=4.12.0,<5.0
+requests>=2.31.0,<3.0
+lxml>=5.0.0,<7.0
+
+# Environment Variables
+python-dotenv>=1.0.0,<2.0
+
+# Async Support
+aiohttp>=3.9.0,<4.0
+
+# Data Processing
+pandas>=2.0.0,<3.0
+
+# Data Validation
+pydantic>=2.7.0,<3.0
+
+# Retry Handling
+tenacity>=8.2.0,<10.0
+
+# Terminal Output
+rich>=13.7.0,<15.0
+
+# JSON Processing
+orjson>=3.9.0,<4.0
+
+# Web UI
+streamlit>=1.40.0,<2.0
