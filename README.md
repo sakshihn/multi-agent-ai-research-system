@@ -121,6 +121,13 @@ Areas to Improve:
 One line verdict:
 ...
 ```
+## 📝 Featured Blog
+
+I also documented the journey behind building this project, sharing the architecture, implementation, and how the Critic Agent acts as an independent reviewer of the other AI components.
+
+📖 **[I Built an AI Team, and One of Them Only Exists to Judge the Others](https://medium.com/@sakshinhoskeri/i-built-an-ai-team-and-one-of-them-only-exists-to-judge-the-others-9c74cddac7b7)**
+
+*Read the full story on Medium.*
 
 ## Limitations
 
