@@ -85,8 +85,6 @@ TAVILY_API_KEY=your_tavily_api_key_here
 - Gemini API key: https://aistudio.google.com/apikey
 - Tavily API key: https://tavily.com
 
-> ⚠️ Never commit your `.env` file. It is already listed in `.gitignore`.
-
 ## Usage
 
 ### Web UI (Streamlit)
